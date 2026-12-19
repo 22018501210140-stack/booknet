@@ -1,18 +1,20 @@
-name: FarmConnect CI 
-on: 
-  push: 
-    branches: [main] 
-    pull_request: [main]  
-jobs: 
-  build-check:  
-  runs-on: ubuntu-latest  
-  name: actions/checkout@v4 
-  ls -la: if [ ! -f "README.md" ]; then echo 
-  "Error : README.md is missing." 
-  exit 1 fi 
-  if [ ! -f "books.csv" ]; 
-  then echo 
-  "Error: books.csv is missing." 
-  exit 1 fi 
-  name:
-   Print build status run: echo "FarmConnect build passed"
+name: FarmConnect CIon:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  build-check:
+    runs-on: ubuntu-latest
+steps:
+  - name: Checkout repository
+    uses: actions/checkout@v4
+
+    - name: Verify required files
+  run: |
+      ls -la
+      if [ ! -f "README.md" ]; then
+      echo "Error: README.md is missing."
+      exit 1 fi if [ ! -f "books.csv" ]; then echo "Error: books.csv is missing." exit 1 fi
+      - name: Print build status
+        run: echo "FarmConnect build passed"
