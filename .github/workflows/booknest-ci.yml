@@ -1,4 +1,5 @@
 name: FarmConnect CIon
+ on:
   push:
     branches: [main]
   pull_request:
