@@ -6,8 +6,8 @@ on:
 jobs: 
   build-check:  
   runs-on: ubuntu-latest  
-  name: actions/checkout@v4: ls -la
-  if [ ! -f "README.md" ]; then echo 
+  name: actions/checkout@v4: 
+  ls -la: if [ ! -f "README.md" ]; then echo 
   "Error : README.md is missing." 
   exit 1 fi 
   if [ ! -f "books.csv" ]; 
