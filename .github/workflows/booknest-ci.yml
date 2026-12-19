@@ -8,10 +8,10 @@ jobs:
   build-check:
     runs-on: ubuntu-latest
 steps:
-  - name: Checkout repository
-    uses: actions/checkout@v4
+  name: Checkout repository
+  uses: actions/checkout@v4
 
-    - name: Verify required files
+  name: Verify required files
   run: |
       ls -la
       if [ ! -f "README.md" ]; then
