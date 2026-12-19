@@ -13,7 +13,5 @@ jobs:
   List project files run: 
   ls -la - 
   name: 
-  Verify required files exist run: | 
-    if [ ! -f "README.md" ]; 
-    then echo "Error: README.md is missing." exit 1 fi if [ ! -f "books.csv" ]; 
-    then echo "Error: books.csv is missing." exit 1 fi - name: Print build status run: echo "FarmConnect build passed"
+  Verify required files exist run: 
+  | if [ ! -f "README.md" ]; then echo "Error: README.md is missing." exit 1 fi if [ ! -f "books.csv" ]; then echo "Error: books.csv is missing." exit 1 fi - name: Print build status run: echo "FarmConnect build passed"
